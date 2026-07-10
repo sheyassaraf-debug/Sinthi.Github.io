@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My View About Nature</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+
+<body onload="welcomeUser()">
+
+    <!-- Original Template Credit -->
+    <div style="
+    background:#000;
+    color:white;
+    height:60px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    font-weight:bold;
+">
+    Original template:
+    <a href="https://freewebsitetemplates.com/preview/puppy/index.html"
+       target="_blank"
+       style="color:lightblue; margin-left:8px;">
+        Puppy Website Template
+    </a>
+</div>
+    <!-- Welcome Message -->
+    <div id="welcomeMessage" style="text-align:center; padding:20px; font-size:28px; font-weight:bold;"></div>
+
+    <div id="body">
+
+        <div id="background">
+            <div>
+                <div>
+                    <div>
+
+                        <h1>MY VIEW ABOUT NATURE</h1>
+
+                        <p>
+                            Being in nature is a reminder that life doesn’t have to be rushed to be meaningful.
+                            The quiet rustle of the leaves, the warmth of the sunlight, and the fresh air
+                            have a way of calming the mind and bringing clarity to the heart.
+                            In a world that constantly demands more, nature gently reminds us to simply be.
+                            Every flower blooms in its own time, every tree grows at its own pace,
+                            and every sunrise brings another chance to begin again.
+                            It’s a place where worries feel lighter, gratitude comes naturally,
+                            and the beauty of the present moment becomes impossible to ignore.
+                            Nature teaches patience, resilience, and hope,
+                            showing us that even after the darkest nights and strongest storms,
+                            life always finds a way to bloom.
+                            Sometimes, the greatest healing isn’t found in words—
+                            it’s found in the quiet embrace of the natural world.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="section">
+
+            <ul>
+
+                <!-- Row 1 -->
+                <li>
+                    <img src="images/img1.jpg" alt="Photo 1" width="300" height="200">
+                    <img src="images/img2.jpg" alt="Photo 2" width="300" height="200">
+                    <img src="images/img7.jpg" alt="Photo 7" width="300" height="200">
+                </li>
+
+                <!-- Row 2 -->
+                <li>
+                    <img src="images/img3.jpg" alt="Photo 3" width="300" height="200">
+                    <img src="images/img4.jpg" alt="Photo 4" width="300" height="200">
+                    <img src="images/img8.jpg" alt="Photo 8" width="300" height="200">
+                </li>
+
+                <!-- Row 3 -->
+                <li>
+                    <img src="images/img5.jpg" alt="Photo 5" width="300" height="200">
+                    <img src="images/img6.jpg" alt="Photo 6" width="300" height="200">
+                    <img src="images/img9.jpg" alt="Photo 9" width="300" height="200">
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div id="footer">
+        <div>
+            <p>
+                Created by: SINTHI SHEYAS SARAF | Student ID: 25224037
+            </p>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        function welcomeUser() {
+
+            let name = prompt("Welcome! Please enter your name:");
+
+            while (name === null || name.trim() === "") {
+                name = prompt("Please enter your name to continue:");
+            }
+
+            alert("Welcome, " + name + "!");
+
+            document.getElementById("welcomeMessage").innerHTML =
+                "<h2>Welcome to my page, " + name + "!</h2>";
+        }
+    </script>
+
+</body>
+</html>
